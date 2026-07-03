@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quest ❤️</title>
+
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+  <source src="assets/music/romantic.mp3" type="audio/mp3">
+</audio>
+
+<button id="musicBtn">🎵 Musique</button>
+
+<!-- INTRO -->
+<section id="intro" class="screen active">
+  <h1 class="fade">Une histoire commence parfois par un simple clic...</h1>
+  <button onclick="start()">Commencer ❤️</button>
+</section>
+
+<!-- CHAPTERS -->
+<section id="chapters" class="screen hidden">
+
+  <div id="chapterText" class="typewriter"></div>
+
+  <button id="nextBtn" onclick="nextChapter()">Continuer ➜</button>
+
+</section>
+
+<!-- CHAPTER 4 -->
+<section id="final" class="screen hidden">
+
+  <div class="card">
+
+    <h2>🌸 Abigail...</h2>
+
+    <p>
+      Les compos sont terminées...<br><br>
+
+      Maintenant, on remet tout entre les mains de Dieu. 🙏🏽<br><br>
+
+      Laisse-moi t’aider à te détendre un peu 😊<br><br>
+
+      <b>Accepterais-tu un date avec moi ?</b><br><br>
+
+      Et si tu t’ennuies… c’est que ce n’est pas moi 😂❤️
+    </p>
+
+    <div class="buttons">
+      <button class="yes">❤️ OUI</button>
+      <button id="noBtn">🙈 JE PRÉFÈRE MA MAISON</button>
+    </div>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
